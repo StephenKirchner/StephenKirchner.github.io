@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - files/
+    - aus-econ-history/   # static site built by Aus Econ History/build.R; copied as-is
 
 website:
   title: "Stephen Kirchner"                     # navbar brand -> index.qmd (About me)
@@ -17,6 +18,8 @@ website:
         href: reviews.qmd
       - text: "Blog"
         href: blog.qmd
+      - text: "Economic History"
+        href: aus-econ-history/index.html
   sidebar:
     style: floating
     # logo: images/profile.jpg                  # uncomment once you add your photo
